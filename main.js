@@ -23,11 +23,10 @@ console.log("Количество четных " + even);
 
 let number = +prompt("Введите число");
 let factorial = +prompt("Введите степень");
-
-for(let i = 1; i < factorial; i++){
-
+let result = 1;
+for(let i = 1; i <= factorial; i++){
+result *= number;
 }
 
-alert(number ** factorial);
-
+alert("Степень равна " + result);
 
